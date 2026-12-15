@@ -123,7 +123,9 @@ dd{margin-top:4px}
 .facts--rows dd{flex:1 1 280px;min-width:0;margin:0}
 .notify{max-width:580px;margin-top:36px;padding:28px;background:var(--bg-2);border:1px solid var(--line-2)}
 .notify-title{margin-bottom:16px;font-weight:500}
-.excerpt p{margin-bottom:20px;font:500 22px/1.7 var(--serif);color:var(--fragment)}
+.excerpt>p:not(.kicker){margin-bottom:20px;font:500 22px/1.7 var(--serif);color:var(--fragment)}
+.excerpt-end{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;margin-top:40px;padding-top:28px;border-top:1px solid var(--line-2)}
+.excerpt .excerpt-end p{margin:0;font:400 16px/1.6 var(--sans);color:var(--text-2)}
 .tiles{display:flex;flex-wrap:wrap;gap:24px}
 .tile{flex:1 1 320px;min-width:0;display:flex;gap:20px;align-items:flex-start;padding:28px;border:1px solid var(--line-2)}
 .tile .label{margin-bottom:8px}
@@ -232,7 +234,7 @@ input::placeholder,textarea::placeholder{color:#8F897E}
   .guide-cover{width:100%;max-width:300px}
   .about,.contact,.toc-wrap{gap:28px}
   .blurb{font-size:21px}
-  .excerpt p{font-size:20px}
+  .excerpt>p:not(.kicker){font-size:20px}
   .news-form .btn,.hero-form .btn,.notify .btn,.form .btn{width:100%}
   .site-footer .wrap{flex-direction:column-reverse;align-items:flex-start}
 }
